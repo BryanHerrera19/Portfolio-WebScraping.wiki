@@ -1,7 +1,7 @@
 Completed Activities:
-Sloan - created a program that scrapes vehicle's model, company, year, milege, price, transmission type, color, fuel type, image, and vin history url to save it in Vehicle class object
-Bryan - 
-Tran - 
+- Sloan: created a program that scrapes vehicle's model, company, year, milege, price, transmission type, color, fuel type, image, and vin history url to save it in Vehicle class object
+- Bryan: 
+- Tran:
 
 Activities Behind Schedule:
 - scraping vin history info
