@@ -1,17 +1,18 @@
 Completed Activities:
 - Sloan: created a program that scrapes vehicle's model, company, year, mileage, price, transmission type, color, fuel type, image, and vin history url to save it in Vehicle class object
 - Bryan: Created a database in MongoDB in order to hold all of the Car Info that will be used in the main application. It is beginning to get filled as new URL's are added to the list from the automator.
-- Tran:
+- Tran: created GUI for the app including welcome screen, search bar, and filter bar option. 
 
 Activities Behind Schedule:
 - scraping vin history info
 - Adding VIN history info to the database
 
 Tasks to be Completed Next Snapshot:
-- creating a program that scrapes vehicle's vin history informations such as number of previous owners, ownership type, last state it was driven.
-- Adding insert functions too add to existing data in order to avoid copies of the same.
+- creating a program that scrapes the vehicle's vin history informations such as the number of previous owners, ownership type, last state it was driven.
+- Adding insert functions to add to existing data in order to avoid copies of the same.
 - Adding search function for database through Python program to give users results through the GUI.
 
-Challenges, Concerns, Impediments:
+Challenges, Concerns, and Impediments:
 - The automated scraping is blocked from vin history website.
 - There was a learning curve for MongoDB and setting up the database as we didn't have much knowledge with non-relational databases.
+- Still getting used to QT designer. 
