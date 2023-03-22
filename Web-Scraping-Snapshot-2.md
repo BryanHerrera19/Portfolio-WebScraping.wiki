@@ -6,11 +6,9 @@ Completed Activities:
 Activities Behind Schedule:
 - Getting filter information from the GUI
 - Database Implementation
-- Getting VIN history and car history with scraper
 
 Tasks to be Completed Next Snapshot:
 - Creating queries from filter information in order to show cars based on users filters from the GUI
-- Get VIN history and car history with scraper in an automated environment
 
 Challenges, Concerns, and Impediments:
 - Tran: The scroll bar didn't work as intended. Never work with any type of database before so kind of having a bit of trouble when connecting the database to the GUI. 
