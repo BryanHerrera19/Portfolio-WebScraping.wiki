@@ -1,15 +1,12 @@
 [Testing Plan](https://github.com/comp195/senior-project-spring-2023-web-scraping/wiki/Test-Plan)
 
 Completed Activities:
-- Sloan: 
+- Sloan: Created executable
 - Bryan: 
 - Tran: 
 
-Activities Behind Schedule:
-- 
-
-Tasks to be Completed Next Snapshot:
+Features We Wanted to Add
 - 
 
 Challenges, Concerns, and Impediments:
-- 
+- When creating an executable, I used pyinstaller and pyinstaller was not supporting .ui files used in the program. So I had to create temporary directory to add all the necessary files.
