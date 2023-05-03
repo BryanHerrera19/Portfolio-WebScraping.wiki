@@ -1,4 +1,4 @@
-Testing plan
+[Testing Plan](https://github.com/comp195/senior-project-spring-2023-web-scraping/wiki/Test-Plan)
 
 Completed Activities:
 - Sloan: 
