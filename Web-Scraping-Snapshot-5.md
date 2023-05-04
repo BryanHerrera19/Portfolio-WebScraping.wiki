@@ -2,7 +2,7 @@
 
 Completed Activities:
 - Sloan: Created executable
-- Bryan: 
+- Bryan: Added the ability to deselect buttons. Also added the ability to select multiple buttons in each filter category, and produce the correct result.
 - Tran: 
 
 Features We Wanted to Add
