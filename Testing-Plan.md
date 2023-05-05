@@ -25,13 +25,13 @@
 ## Database
 ### Can the GUI connect to MongoDB?
 * This was tested with simple unit testing on wether the connection to the database was successful or not.
-## Can documents be returned from MongoDB?
+### Can documents be returned from MongoDB?
 * This was tested via unit testing as well to see if any dictionaries were returned by the MongoDB.
-## Can you query using the filters?
+### Can you query using the filters?
 * This was tested by unit testing by selecting different variations of filters to ensure that documents were returned from the database.
-## Are the filtered results correct?
+### Are the filtered results correct?
 * This was tested by doing different use cases manually. By selecting different filters I was able to use the same filter with the Mongo Atlas application to verify wether or not the queries were correct.
-## Can you query using the search bar?
+### Can you query using the search bar?
 * The search bar was tested with unit testing with various inputs. These queries were also tested for correct results the same as the filtered queries.
 
 ***
