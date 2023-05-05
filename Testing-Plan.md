@@ -22,7 +22,6 @@
 
 ***
 
-
 ## Database
 ### Can the GUI connect to MongoDB?
 * This was tested with simple unit testing on wether the connection to the database was successful or not.
@@ -34,6 +33,8 @@
 * This was tested by doing different use cases manually. By selecting different filters I was able to use the same filter with the Mongo Atlas application to verify wether or not the queries were correct.
 ## Can you query using the search bar?
 * The search bar was tested with unit testing with various inputs. These queries were also tested for correct results the same as the filtered queries.
+
+***
 
 ## GUI
 
