@@ -1,7 +1,7 @@
 Welcome to the senior-project-spring-2023-web-scraping wiki!
 
 The program has two parts, Scraper and GUI.
-The packaged programs are also two parts Scraper and GUI under `dist `folder. 
+The packaged programs are also two parts Scraper and GUI under `dist` folder. 
 Zipped versions are also available under `dist `folder.
 
 To run the scraper program, follow this step.
