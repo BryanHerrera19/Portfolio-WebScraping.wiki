@@ -37,4 +37,16 @@
 ***
 
 ## GUI
+### Are GUI app displayable?
+* This is tested with a successful running GUI 
+### Can the GUI switch between multiple windows?
+* This is tested by running the GUI and successfully transitioning to other windows freely with general buttons
+### Are all of the buttons displayed as intended?
+* This is tested with running GUI with all of the buttons displayed 
+### Are general buttons (quit, inventory, refresh, return) working according to their functionalities?
+* This is tested with running GUI and all the button functionalities worked as intended
+### Is the GUI successfully display the info from the database?
+* This is tested with car details showing up on the GUI as the GUI running
+### Are the filter buttons successfully linked to the filtered value and worked intended?
+* Filter buttons were tested and cars were showing based on the filter options that were clicked.
 
